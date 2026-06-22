@@ -1,6 +1,6 @@
 # first-pr
 
-A samll practice repository for opening your first pull request.
+A small practice repository for opening your first pull request.
 
 ## Getting started
 
@@ -10,4 +10,4 @@ A samll practice repository for opening your first pull request.
 
 ## Contributing
 
-Contributions are welcom! Please open an issue before submiting a pull request.
+Contributions are welcome! Please open an issue before submitting a pull request.
